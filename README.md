@@ -19,7 +19,7 @@ DevOps & Versionamento: Docker, Nginx, Husky (pre-commit e pre-push) e GitFlow (
 🔗 Links e Repositório
 
 Repositório no GitHub: https://github.com/matheus-pires-costa/tech-academy6
-
+Site: http://cnestetica.infinityfree.io/
 Hospedagem / Deploy: Configuração preparada para API em Node.js/TypeScript/Prisma e front-end estático (dist), com deploy em andamento.
 
 🔑 Credenciais de Acesso Padrão
