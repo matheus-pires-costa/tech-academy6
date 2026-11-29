@@ -20,6 +20,8 @@ DevOps & Versionamento: Docker, Nginx, Husky (pre-commit e pre-push) e GitFlow (
 
 Repositório no GitHub: https://github.com/matheus-pires-costa/tech-academy6
 Site: http://cnestetica.infinityfree.io/
+Site reserva: https://snazzy-cannoli-8f273e.netlify.app/
+
 Hospedagem / Deploy: Configuração preparada para API em Node.js/TypeScript/Prisma e front-end estático (dist), com deploy em andamento.
 
 🔑 Credenciais de Acesso Padrão
