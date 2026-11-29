@@ -27,4 +27,4 @@ Para testar e explorar o sistema na aplicação, utilize as seguintes credenciai
 
 E-mail: admin@cnestetica.com
 
-Senha: 123456
+Senha: Admin123
